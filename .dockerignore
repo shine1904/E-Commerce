@@ -1,0 +1,9 @@
+vendor/
+node_modules/
+.git
+.idea
+logs/
+upload/
+public/userfiles/
+*.log
+composer.lock
